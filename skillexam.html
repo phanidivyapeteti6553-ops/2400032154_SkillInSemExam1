@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Click Event</title>
+  <style>
+    body {
+      text-align: center;
+      margin-top: 50px;
+      font-family: Arial, sans-serif;
+    }
+    .event-button {
+      background-color: skyblue;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .event-button:hover {
+      background-color: deepskyblue;
+    }
+    .event-message {
+      color: green;
+      font-size: 18px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <button class="event-button" onclick="showMessage()">Click Me</button>
+  <p id="message" class="event-message">Click the button to see magic!</p>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerText = "You clicked the button!";
+      alert("Button Clicked!");
+    }
+  </script>
+</body>
+</html>
